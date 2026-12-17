@@ -145,7 +145,7 @@ if (typeof document !== "undefined") {
     first = bases["Dark (CARTO)"] = L.tileLayer("https://basemaps.cartocdn.com/rastertiles/dark_all/{z}/{x}/{y}.png?key=" + CARTO_KEY,
       { maxZoom: 19, attribution: "&copy; OpenStreetMap contributors &copy; CARTO" });
   }
-  bases["Dark (Esri)"] = esri; bases["OpenStreetMap (dark, web hosting only)"] = osm;
+  bases["Dark (Esri)"] = esri; bases["OpenStreetMap"] = osm;
   (first || esri).addTo(map);
   L.control.layers(bases, null, { position: "topright", collapsed: true }).addTo(map);
   let start = { lat: 52.5208, lng: 13.4094 };
