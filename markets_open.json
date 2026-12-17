@@ -1,0 +1,392 @@
+[
+ {
+  "id": "11",
+  "name": "Berliner Weihnachtszeit am Roten Rathaus",
+  "lat": 52.5193,
+  "lng": 13.4071,
+  "typ": "klassiker",
+  "bezirk": "Mitte",
+  "eintritt": "frei",
+  "oepnv": "U Rotes Rathaus, S+U Alexanderplatz"
+ },
+ {
+  "id": "205",
+  "name": "Christmas Avenue",
+  "lat": 52.4996,
+  "lng": 13.35373,
+  "typ": "szene",
+  "bezirk": "Tempelhof-Schöneberg",
+  "eintritt": "frei",
+  "oepnv": "U Nollendorfplatz"
+ },
+ {
+  "id": "256",
+  "name": "Glühwald am Uber Platz",
+  "lat": 52.50555,
+  "lng": 13.44347,
+  "typ": "klassiker",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "eintritt": "frei",
+  "oepnv": "S+U Warschauer Str."
+ },
+ {
+  "id": "32",
+  "name": "Heissa Holzmarkt Winterfestival",
+  "lat": 52.5119,
+  "lng": 13.42536,
+  "typ": "szene",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "eintritt": "kosten",
+  "oepnv": null
+ },
+ {
+  "id": "23",
+  "name": "Historische Weihnacht auf dem RAW-Gelände",
+  "lat": 52.50711,
+  "lng": 13.45529,
+  "typ": "historisch",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "eintritt": "kosten",
+  "oepnv": "S+U Warschauer Str."
+ },
+ {
+  "id": "161",
+  "name": "Kulinarischer Weihnachtsmarkt beim Weinlobbyisten",
+  "lat": 52.48655,
+  "lng": 13.35923,
+  "typ": "kiez",
+  "bezirk": "Tempelhof-Schöneberg",
+  "eintritt": "frei",
+  "oepnv": "S Julius-Leber-Brücke"
+ },
+ {
+  "id": "230",
+  "name": "Lichtenberger Winterzeit",
+  "lat": 52.53401,
+  "lng": 13.50247,
+  "typ": "rummel",
+  "bezirk": "Lichtenberg",
+  "eintritt": "frei",
+  "oepnv": null
+ },
+ {
+  "id": "217",
+  "name": "Lucia Weihnachtsmarkt in der Kulturbrauerei",
+  "lat": 52.539,
+  "lng": 13.413,
+  "typ": "klassiker",
+  "bezirk": "Pankow",
+  "eintritt": "frei",
+  "oepnv": null
+ },
+ {
+  "id": "226",
+  "name": "Nordberliner Weihnachtsrummel",
+  "lat": 52.58272,
+  "lng": 13.28456,
+  "typ": "rummel",
+  "bezirk": "Reinickendorf",
+  "eintritt": "frei",
+  "oepnv": "U Borsigwerke"
+ },
+ {
+  "id": "77",
+  "name": "Oh du Schöneweide",
+  "lat": 52.46141,
+  "lng": 13.51185,
+  "typ": "rummel",
+  "bezirk": "Treptow-Köpenick",
+  "eintritt": "ticket",
+  "oepnv": null
+ },
+ {
+  "id": "242",
+  "name": "Spandauer Weihnachtsmarkt in der Altstadt",
+  "lat": 52.537,
+  "lng": 13.204,
+  "typ": "klassiker",
+  "bezirk": "Spandau",
+  "eintritt": "frei",
+  "oepnv": "U Altstadt Spandau"
+ },
+ {
+  "id": "248",
+  "name": "Spandauer Winterland",
+  "lat": 52.53348,
+  "lng": 13.19961,
+  "typ": "rummel",
+  "bezirk": "Spandau",
+  "eintritt": "frei",
+  "oepnv": "S Spandau, S+U Rathaus Spandau"
+ },
+ {
+  "id": "201",
+  "name": "Weihnachten an der Spree",
+  "lat": 52.50174,
+  "lng": 13.44864,
+  "typ": "rummel",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "eintritt": "ticket",
+  "oepnv": "S+U Warschauer Straße"
+ },
+ {
+  "id": "213",
+  "name": "Weihnachtsmarkt am Alexanderplatz",
+  "lat": 52.5219,
+  "lng": 13.4132,
+  "typ": "klassiker",
+  "bezirk": "Mitte",
+  "eintritt": "frei",
+  "oepnv": "S+U Alexanderplatz"
+ },
+ {
+  "id": "264",
+  "name": "Weihnachtsmarkt am KaDeWe",
+  "lat": 52.5015,
+  "lng": 13.3425,
+  "typ": "klassiker",
+  "bezirk": "Tempelhof-Schöneberg",
+  "eintritt": "frei",
+  "oepnv": "U Wittenbergplatz"
+ },
+ {
+  "id": "68",
+  "name": "Weihnachtsmarkt am Schloss Charlottenburg",
+  "lat": 52.5195,
+  "lng": 13.295,
+  "typ": "klassiker",
+  "bezirk": "Charlottenburg-Wilmersdorf",
+  "eintritt": "frei",
+  "oepnv": null
+ },
+ {
+  "id": "95",
+  "name": "Weihnachtsmarkt am Tempelhofer Hafen",
+  "lat": 52.45488,
+  "lng": 13.38454,
+  "typ": "klassiker",
+  "bezirk": "Tempelhof-Schöneberg",
+  "eintritt": "frei",
+  "oepnv": "U Ullsteinstr."
+ },
+ {
+  "id": "101",
+  "name": "Weihnachtsmarkt an den Hallen am Borsigturm",
+  "lat": 52.58514,
+  "lng": 13.28574,
+  "typ": "klassiker",
+  "bezirk": "Reinickendorf",
+  "eintritt": "frei",
+  "oepnv": "U Alt-Tegel, S Tegel"
+ },
+ {
+  "id": "143",
+  "name": "Weihnachtsmarkt an der Gedächtniskirche",
+  "lat": 52.5048,
+  "lng": 13.335,
+  "typ": "klassiker",
+  "bezirk": "Charlottenburg-Wilmersdorf",
+  "eintritt": "frei",
+  "oepnv": "U Kurfürstendamm, S+U Zoologischer Garten"
+ },
+ {
+  "id": "83",
+  "name": "Weihnachtsrummel am Alice-Salomon-Platz",
+  "lat": 52.53649,
+  "lng": 13.60478,
+  "typ": "rummel",
+  "bezirk": "Marzahn-Hellersdorf",
+  "eintritt": "frei",
+  "oepnv": "U Hellersdorf"
+ },
+ {
+  "id": "214",
+  "name": "WeihnachtsZauber Gendarmenmarkt",
+  "lat": 52.5137,
+  "lng": 13.3926,
+  "typ": "klassiker",
+  "bezirk": "Mitte",
+  "eintritt": "kosten",
+  "oepnv": "U Stadtmitte, U Hausvogteiplatz"
+ },
+ {
+  "id": "212",
+  "name": "Winterlights im Dark Matter",
+  "lat": 52.49282,
+  "lng": 13.49293,
+  "typ": "rummel",
+  "bezirk": "Lichtenberg",
+  "eintritt": "ticket",
+  "oepnv": null
+ },
+ {
+  "id": "17",
+  "name": "Wintermarkt am Humboldt Forum",
+  "lat": 52.517,
+  "lng": 13.402,
+  "typ": "klassiker",
+  "bezirk": "Mitte",
+  "eintritt": "frei",
+  "oepnv": "U Museumsinsel"
+ },
+ {
+  "id": "65",
+  "name": "Wintershopping in der Wilmersdorfer Straße",
+  "lat": 52.5078,
+  "lng": 13.3064,
+  "typ": "klassiker",
+  "bezirk": "Charlottenburg-Wilmersdorf",
+  "eintritt": "frei",
+  "oepnv": "U Wilmersdorfer Str., U Bismarckstr."
+ },
+ {
+  "id": "216",
+  "name": "Winterwelt am Potsdamer Platz",
+  "lat": 52.50844,
+  "lng": 13.37436,
+  "typ": "klassiker",
+  "bezirk": "Mitte",
+  "eintritt": "frei",
+  "oepnv": "S+U Potsdamer Platz"
+ },
+ {
+  "id": "272",
+  "name": "Zehlendorfer Weihnachtsmarkt",
+  "lat": 52.4341,
+  "lng": 13.2596,
+  "typ": "klassiker",
+  "bezirk": "Steglitz-Zehlendorf",
+  "eintritt": "frei",
+  "oepnv": "S Zehlendorf"
+ },
+ {
+  "id": "239",
+  "name": "Nordische Märchenweihnacht am Gutshof Britz",
+  "lat": 52.44579,
+  "lng": 13.438,
+  "typ": "historisch",
+  "bezirk": "Neukölln",
+  "eintritt": "kosten",
+  "oepnv": null
+ },
+ {
+  "id": "223",
+  "name": "Weihnachtsmarkt auf der Lohmühleninsel",
+  "lat": 52.49713,
+  "lng": 13.45001,
+  "typ": "kunst",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "eintritt": "frei",
+  "oepnv": null
+ },
+ {
+  "id": "224",
+  "name": "Winter Wonderland im Britzer Garten",
+  "lat": 52.43308,
+  "lng": 13.41577,
+  "typ": "natur",
+  "bezirk": "Neukölln",
+  "eintritt": "kosten",
+  "oepnv": null
+ },
+ {
+  "id": "128",
+  "name": "Adventsmarkt auf der Domäne Dahlem",
+  "lat": 52.45916,
+  "lng": 13.28921,
+  "typ": "natur",
+  "bezirk": "Steglitz-Zehlendorf",
+  "eintritt": "kosten",
+  "oepnv": "U Dahlem-Dorf"
+ },
+ {
+  "id": "44",
+  "name": "Umwelt- und Weihnachtsmarkt in der Sophienstraße",
+  "lat": 52.52544,
+  "lng": 13.4015,
+  "typ": "natur",
+  "bezirk": "Mitte",
+  "eintritt": "frei",
+  "oepnv": "S Hackescher Markt, U Weinmeisterstr."
+ },
+ {
+  "id": "74",
+  "name": "Weddingmarkt Weihnachtsausgabe",
+  "lat": 52.54638,
+  "lng": 13.35917,
+  "typ": "kunst",
+  "bezirk": "Mitte",
+  "eintritt": "frei",
+  "oepnv": "U Leopoldplatz"
+ },
+ {
+  "id": "137",
+  "name": "Weihnachten in Westend",
+  "lat": 52.51139,
+  "lng": 13.25893,
+  "typ": "kiez",
+  "bezirk": "Charlottenburg-Wilmersdorf",
+  "eintritt": "frei",
+  "oepnv": null
+ },
+ {
+  "id": "26",
+  "name": "Winterquartier Berlin",
+  "lat": 52.50357,
+  "lng": 13.45853,
+  "typ": "rummel",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "eintritt": "spende",
+  "oepnv": null
+ },
+ {
+  "id": "152",
+  "name": "Adventsökomarkt am Kollwitzplatz",
+  "lat": 52.53605,
+  "lng": 13.41704,
+  "typ": "natur",
+  "bezirk": "Pankow",
+  "eintritt": "frei",
+  "oepnv": null
+ },
+ {
+  "id": "234",
+  "name": "Alpinia Wintermarkt",
+  "lat": 52.4211,
+  "lng": 13.39197,
+  "typ": "kiez",
+  "bezirk": "Tempelhof-Schöneberg",
+  "eintritt": "frei",
+  "oepnv": null
+ },
+ {
+  "id": "53",
+  "name": "Glühweingarten im ://about blank",
+  "lat": 52.50248,
+  "lng": 13.4663,
+  "typ": "szene",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "eintritt": "frei",
+  "oepnv": "S Ostkreuz"
+ },
+ {
+  "id": "5",
+  "name": "Kunsthandwerklicher Weihnachtsmarkt am Mexikoplatz",
+  "lat": 52.43677,
+  "lng": 13.23324,
+  "typ": "kunst",
+  "bezirk": "Steglitz-Zehlendorf",
+  "eintritt": "frei",
+  "oepnv": "S Mexikoplatz"
+ },
+ {
+  "id": "229",
+  "name": "Merry Markthalle",
+  "lat": 52.50203,
+  "lng": 13.43203,
+  "typ": "kunst",
+  "bezirk": "Friedrichshain-Kreuzberg",
+  "eintritt": "frei",
+  "oepnv": null
+ }
+]

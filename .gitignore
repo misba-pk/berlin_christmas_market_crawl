@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+route.geojson
+*.log
+.env
+.chache
+xmas_planner.zip
+cache/
+markets_berlin_2026.json
+xmas_planner.zip
