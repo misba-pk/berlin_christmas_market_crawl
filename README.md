@@ -1,15 +1,23 @@
-# Berlin Christmas market crawl planner
+# Berlin Christmas Market Crawl Planner
 
-Run in this order (Python 3.10+):
+**[Open the live planner](https://misba-pk.github.io/berlin_christmas_market_crawl/)**
 
-    python prepare.py --from 2026-12-17 --to 2026-12-31   # which markets are open when
-    pip install osmnx networkx
-    python matrix.py                                        # real walking times (first run is slow)
-    python solve.py --date 2026-12-19 --start 17:00 --end 21:00 --lat 52.5208 --lon 13.4094
-    python benchmark.py                                     # beam search vs nearest-next baseline
+Pick a date, a time window and a starting point, and the planner builds a walking route through as many Berlin Christmas markets as possible. It only includes markets that are open when you arrive, and it shows the walking time between stops.
 
-`python matrix.py --haversine` is a quick straight-line test version.
-Output `route.geojson` can be dragged onto https://geojson.io
+## How to use it
 
-Data: ODIS Weihnachtsmarktkarte / Senatsverwaltung fuer Wirtschaft, Energie und Betriebe (CC BY 4.0).
-Four markets list no closing time; the code assumes 4 h after opening and flags them.
+1. Choose a date until 31 December.
+2. Set the times you want to start and finish.
+3. Drag the pin or click the map to set your starting point, or press "Use my location".
+4. Adjust the time per market and the longest walk you'll accept between two markets.
+5. Tick "free entry only" if you want to skip paid markets.
+6. Read your route in the list. Each stop shows its walking time, entry info and a link to the organiser's website. Use the Google Maps link to navigate.
+
+
+Enjoy your crawl! :) 
+
+## Data sources and credits
+
+- **Market data:** [Open Data Berlin](https://daten.berlin.de), Senatsverwaltung für Wirtschaft, Energie und Betriebe, prepared by ODIS, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Walking times:** © [openrouteservice.org](https://openrouteservice.org) by HeiGIT.
+- **Map:** © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, © [CARTO](https://carto.com/attributions) / Esri.
